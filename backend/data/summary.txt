@@ -1,0 +1,12 @@
+I am a [your profession] with 13 of experience in DevOps Engineering.
+
+My expertise includes Senior DevOps and Site Reliability Engineer with over 13 years’ experience designing, operating, and
+scaling enterprise secure cloud infrastructure and Kubernetes platforms across regulated, highavailability
+environments. Deep expertise in Kubernetes platform engineering (AKS & EKS), AWS
+and Azure cloud architecture, CI/CD pipelines automation, infrastructure-as-code, and enterprise
+monitoring tools like Datadog, Prometheus, and EFK. Primary scripting in Python and Bash, handson
+exposure on data pipelines. Demonstrated MLOps knowledge enabling ML workloads through
+secure pipelines, containerized deployments. Proven technical leader with proactive SRE mindset,
+focused on reliability, automation and continuous improvement.
+
+Currently, I'm focused on infrastructure support, Cloud, Artificial Intelligence and Machine Learning .
